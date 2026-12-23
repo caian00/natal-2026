@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Feliz Natal, Rafaela</title>
+<title>Presente de Natal da Rafa</title>
+<meta property="og:title" content="Presente de Natal da Rafa">
+<meta property="og:description" content="Toque para abrir">
+<meta property="og:type" content="website">
 <meta name="description" content="Um cartão de Natal interativo: toque na árvore para ver as fotos e abrir os presentes.">
 <meta name="claude:search" content="Um cartão de Natal interativo em forma de árvore iluminada ao entardecer. A pessoa abre um envelope lacrado, toca nas bolas da árvore para ver fotos dentro de enfeites de vidro e abre os presentes embaixo para encontrar vales e promessas escritos à mão. Tem neve caindo, luzes piscando, música de caixinha e uma surpresa final quando tudo é aberto. Também chamado de bilhete de Natal, cartão virtual, árvore de recordações.">
 
@@ -1338,7 +1341,7 @@ function montarCapa(){
   $("#coverEyebrow").textContent="Natal de "+CARD.ano;
   $("#coverName").textContent=CARD.para;
   $("#coverEnv").innerHTML=envelopeSVG(esc(CARD.para));
-  document.title="Para "+CARD.para+" — Natal de "+CARD.ano;
+  document.title="Presente de Natal da Rafa";
 }
 function abrirCartao(){
   const cv=$("#cover");
